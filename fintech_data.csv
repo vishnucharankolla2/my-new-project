@@ -1,0 +1,11 @@
+date,region,product,transactions,revenue
+2025-01-01,Munich,Loans,95,4218
+2025-01-02,Berlin,Cards,193,2176
+2025-01-03,Hamburg,Loans,138,7840
+2025-01-04,Munich,Cards,175,5795
+2025-01-05,Berlin,Loans,156,8874
+2025-01-06,Hamburg,Cards,65,4004
+2025-01-07,Munich,Loans,76,7124
+2025-01-08,Berlin,Cards,93,2965
+2025-01-09,Hamburg,Loans,92,7280
+2025-01-10,Munich,Cards,195,4773
